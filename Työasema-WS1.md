@@ -9,14 +9,25 @@ Keskumuisti | 2 GB
 Levytila | 60 GB
 Verkkokortti | NAT
 
-## ShareX
-Destination location:
-      C:\Program Files\ShareX
+## Sovellukset
+Koneeseen asennettiin asennuksen yhteydessä seuraavat ohjelmat:
+1. Chrome
+2. Firefox
+3. Github Desktop
+4. ShareX
 
-Additional tasks:
-      Additional shortcuts:
-         Create a desktop shortcut
-         Show "Upload with ShareX" button in Windows Explorer context menu
-         Create a send to shortcut
-      Other tasks:
-         Run ShareX when Windows starts
+![Sovellusten pikakuvakkeet](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/Kuvakkeet.png)
+
+### ShareX
+
+Kuvaruutukaappauksia varten koneeseen asennettiin ShareX-ohjelma. [Ohjevideo](https://www.youtube.com/watch?v=NVOZ9_qmz3Y)
+
+| Asetus | Arvo |
+|---|---|
+Destination location | C:\Program Files\ShareX
+Pikakuvakkeet | desktop shortcut
+Valikkotoiminnot | Upload with ShareX", send to shortcut
+
+Sovellus käynnityy aina Windowsin käynnistyksen yhteydessä
+
+         
