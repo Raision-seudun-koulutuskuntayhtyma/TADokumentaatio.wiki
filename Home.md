@@ -75,3 +75,9 @@ Ethernet II, Src: VMware_61:cf:ee (00:0c:29:61:cf:ee), Dst: VMware_b1:55:90 (00:
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
 ```
+
+## IP-datagrammi
+Ip-paketin täsmällinen kuvaus löytyy [Wkipediasta](https://en.wikipedia.org/wiki/IPv4#Header)
+Yksinkertaistettuna rakenne on seuraava:
+
+![IP-datagrammi](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/IPDatagrammi.png)
