@@ -48,3 +48,8 @@ Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun li
 Lähiverkossa dataa siirretään ethernet-kehyksinä. Niiden sisällä kulkevat korkeamman tason protokollat. Sisäkkäisten pakettirakenteiden käyttämistä kutsutaan kapseloinniksi (Encapsulation). Kullekin kapselille on käyttöjärjestelmässä oma komponentti. Rakennetta voidaan kuvata myös erilaisten kerrosmallien avulla. Niistä tunnetuin on ISO:n OSI-malli.
 
 ![Kapselointi](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/Kapselointi.png)
+
+## Ethernet-kehys
+Kehysen esnimmäinen tieto on tahdistuskuvio, josta verkkokortti tietää, että se lukee kehystä alusta asti. Sen jälkeen tulevat vastaanottavan ja lähettävän koneen MAC-osoitteet (Media Access Control). Niiden jälkeen tulee 2 kenttää SSAP (Source Service Access Point) ja DSAP (Destination Service Access Point) joissa oleva numero koodi kertoo, mitä pakettia ethernet-kehys kantaa sisällään. Viimeisenä tietona kehyksessä on varmistussumma. Siitä käytetään kahta lyhennettä FCS (Frame Check Sequence) tai CRC (Cyclical Redundancy Check). Lähettävä verkkokortti laskee sen ja lisää kehyksen loppuun. Vastaanottava verkkokortti laskee sen myös ja vertaa sitä kehyksen mukana tulleeseen. Jos luku on sama, oletetaan etteivät tiedot ole muuttuneet matkalla.
+
+![Ethernet-kehys](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/EthernetKehys.png)
