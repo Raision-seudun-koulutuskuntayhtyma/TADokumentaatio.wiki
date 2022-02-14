@@ -81,3 +81,36 @@ Ip-paketin täsmällinen kuvaus löytyy [Wkipediasta](https://en.wikipedia.org/w
 Yksinkertaistettuna rakenne on seuraava:
 
 ![IP-datagrammi](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/IPDatagrammi.png)
+
+```
+Internet Protocol Version 4, Src: 192.168.196.129, Dst: 192.168.196.10
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 62
+    Identification: 0xfaa0 (64160)
+    Flags: 0x00
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 128
+    Protocol: UDP (17)
+    Header Checksum: 0x0000 [validation disabled]
+    Source Address: 192.168.196.129
+    Destination Address: 192.168.196.10
+
+```
+
+## UDP-datagrammi
+Lyhyitä ja rutiiniluonteisia sanomia lähetettäessä käytetaan UDP-protokollaa.
+
+![UDP-datagrammi](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/UDPDatagrammi.png)
+
+```
+User Datagram Protocol, Src Port: 65336, Dst Port: 53
+    Source Port: 65336
+    Destination Port: 53
+    Length: 42
+    Checksum: 0x0a19 [unverified]
+```
