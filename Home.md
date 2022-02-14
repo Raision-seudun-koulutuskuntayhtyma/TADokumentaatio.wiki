@@ -21,7 +21,16 @@ Verkko-osan pituus ei välttämättä noudata luokkajakoa, vaan kaikki vaihtoehd
 
 ![Operaattorin linkkiverkot](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/OperaattorinLinkkiverkot.png)
 
-## Osioitteenkääntöpalvelu
+# Yhteydet ja portit
+Kun kone ottaa yhteyden toiseen koneeseen, sen on tiedettävä kohdekoneen IP-osoitteen lisäksi sovelluksen käyttämä porttinumero. Yhdessä ne muodostavat ns. socetin. Termi tarkoittaa pistotulppaa ja analogia on melko osuvat.
+
+![UDP-yhteys](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/UDPYhteys.png)
+
+UDP-protokollaa (User Datagram Protocol) käytettäessä asiakas lähettää palvelimelle viestin, kun palvelimen IP-osoite on selvitetty DNS-palvelimelta. Asiakasohjelmisto tietää aina palvelimen käyttämän porttinumeron. Yhteyden mukana palvelimelle menee tieto asiakkaan käyttämästä IP-osoitteesta ja porttinumerosta. UDP on ns. yhteydetön protokolla, jossa paketit lähetetään siitä erikseen sopimatta. Pakettien perillemenoa ei myöskaan tarkisteta protokolla tasolla. UDP-protokollaa kutsutaan tästä syystä lähetä ja rukoile protokollaksi (send and pray protocol). Käytetään lähinnä pikkusovellusten kanssa. Esim DNS-palvelu perustuu UDP-protokollaan. Siinä palvelimet käyttävät porttiaa 53. Portteja on kaiken kaikkiaan 65535 kpl.
+
+Jos tarvitaan luotettavaa yhteyttä, käytetään TCP-protokollaa (Transmission Control Protocol). Siinä socket muodostetaan samalla tavalla. Yhteyttä ei kuitenkaan voi avata, ennen kuin sen muodostamisesta on sovittu. Yhteyden aikana laitteet ilmoittavat toisilleen kuinka paljon dataa ne kullonkin suostuvat ottamaan vastaan ja kuittaavat saamansa paketit määrävälein. Monimutkainen ja hitaampi, mutta luotettava. Käytetään suuremmissa palveluissa, esim. Web-palvelut HTTP ja HTTPS käyttävät TCP-protokollaa.
+
+## Osoitteenkääntöpalvelu
 
 Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun liikenne menee internettiin, yksityinen osoite vaihdetaan julkiseksi osoitteeksi Network Address Translation -palvelussa (NAT).
 
@@ -32,3 +41,4 @@ Intranet-osoitteita käytetään organisaatioiden sisäisissä verkoissa. Kun li
 192.168.196.100 | 5237 | 123.77.1.10 | 80 | 86.88.124.2 | 9000
 192.168.196.105 | 4201 | 123.77.1.10 | 80 | 86.88.124.2 | 9001
 
+> :warning: Kaikki sovellukset eivät käytä porttinumerointa lainkaan. Esimerkiksi PING käyttää ICMP-protokollaa (Internet Control Managemet Protocol). Koska ICMP:ssa ei ole porttinumeroita useampi kone ei voi pingata samaa internetosoitetta.
