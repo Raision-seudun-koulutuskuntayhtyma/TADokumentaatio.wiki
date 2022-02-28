@@ -16,3 +16,8 @@ DNS-palvelu toimi kolmen eri tekniikan sekamuotona.
 4. Kysy .com-päätteista vastaavalta nimipalvelimelta, palautetaan niiden IP-osoitelista
 6. Kysy .ibm:n nimipalvelimilta, palautetaan lista ibm:n julkisista nimipalvelimista
 8. Lopullinen vastaus: www.ibm.com + lista sen käyttämistä IP-sosoitteista
+
+
+### Rekursiivinen kysely
+
+![Rekursiivinen kysely](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/Rekursiivinen.png)
