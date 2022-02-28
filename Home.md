@@ -114,3 +114,9 @@ User Datagram Protocol, Src Port: 65336, Dst Port: 53
     Length: 42
     Checksum: 0x0a19 [unverified]
 ```
+
+## TCP-segmentti
+Silloin, kun tarvitaan luotettavaa tiedonsiirtoa, käytetään TCP-protokollaa. Siinä on mekanismist yhteyden avaamisesta ja päättämisestä sopimiseen sekä kulloinkin lähetettävän datamäärän hallintaan. Yhteyden avaamisesta ja sulkemisesta käytetään yleisesti termiä kättely (hand shaking) ja siirtomäärien hallinnasta termiä vuonohjaus (flow control). Kättely tapahtuu lippujen (flag) avulla ja vuonohjaus ns. ikkunakoon (Window size) avulla. Tarkka kuvaus löytyy [Wikipediasta](https://en.wikipedia.org/wiki/Transmission_Control_Protocol).
+
+![Yksinkertaistettu TCP-segmentin rakenne](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/TCPSegementti.png)
+
