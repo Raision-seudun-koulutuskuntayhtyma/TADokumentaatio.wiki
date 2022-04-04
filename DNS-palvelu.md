@@ -21,3 +21,5 @@ DNS-palvelu toimi kolmen eri tekniikan sekamuotona.
 ### Rekursiivinen kysely
 
 ![Rekursiivinen kysely](https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/blob/main/docs/pictures/Rekursiivinen.png)
+
+Rekursiivisessa kyselyssä oma DNS-palvelin huolehtii kyselystä asiakkaan puolesta ja tallentaa saamansa vastauksen muita asiakkaita varten välimuistiinsa (DNS Cache). Esimerkissä IBM:n DNS-palvelin kertoo Rasekon DNS-palvelimelle, kuinka kauan se saa pitää tieto välimuistissaan.
